@@ -1,4 +1,5 @@
 import { useState } from "react";
+import pic5 from "/public/images/Logo.jpg";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -6,7 +7,7 @@ function Navbar() {
   return (
     <div className="navbar">
       <img
-        src="/public/images/Logo.jpg"
+        src={pic5}
         alt="Logo"
         style={{ width: "50px", height: "50px", borderRadius: "50%" }}
       />
