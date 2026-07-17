@@ -62,7 +62,7 @@ export default function Hero() {
 
           <div className="about-image">
             <img 
-              src="/istockphoto-2216210268-1024x1024.jpg" 
+              src="/public/images/istockphoto-2216210268-1024x1024.jpg" 
               alt="player" 
             />
           </div>
@@ -71,7 +71,7 @@ export default function Hero() {
 
         {/* OWNER SECTION */}
         <div className="owner">
-          <img src="/Logo.jpg" alt="Owner" />
+          <img src="/public/images/Logo.jpg" alt="Owner" />
 
           <div className="owner-info">
             <h3>Club Owner</h3>

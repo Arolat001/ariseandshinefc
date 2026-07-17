@@ -6,7 +6,7 @@ function Navbar() {
   return (
     <div className="navbar">
       <img
-        src="/Logo.jpg"
+        src="/public/images/Logo.jpg"
         alt="Logo"
         style={{ width: "50px", height: "50px", borderRadius: "50%" }}
       />

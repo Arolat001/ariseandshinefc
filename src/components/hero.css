@@ -131,7 +131,7 @@ body {
 .hero {
   width: 100%;
   min-height: 100vh;
-  background-image: url("/istockphoto-2216210268-1024x1024.jpg");
+  background-image: url("/public/images/istockphoto-2216210268-1024x1024.jpg");
   background-size: cover;
   background-position: center;
   position: relative;
