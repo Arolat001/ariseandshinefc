@@ -1,0 +1,111 @@
+/* ================= TEAM SECTION ================= */
+#team {
+  padding: 80px 20px;
+  text-align: center;
+  color: white;
+
+  /* Background image (stable & well-sized) */
+  background-image: url("/public/images/istockphoto-2216210268-1024x1024.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: scroll; /* prevents weird shaking */
+  
+  position: relative;
+
+}
+
+
+/* Overlay for readability */
+#team::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+#team h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  position: relative;
+  z-index: 2;
+}
+
+/* ================= TEAM GRID ================= */
+.team-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  position: relative;
+  z-index: 2;
+}
+
+/* ================= PLAYER CARD ================= */
+.team-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 15px;
+  height:100%;
+  padding: 20px;
+  backdrop-filter: blur(8px);
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Smooth hover (NO shaking) */
+.team-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* ================= PLAYER IMAGE ================= */
+.team-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+
+  margin-bottom: 15px;
+}
+
+/* ================= PLAYER TEXT ================= */
+.team-card h3 {
+  margin: 10px 0 5px;
+  font-size: 1.3rem;
+}
+
+.team-card p {
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+.teams.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablets */
+@media (max-width: 768px) {
+  #team h2 {
+    font-size: 2rem;
+  }
+
+  .team-card img {
+    height: 220px;
+  }
+}
+
+/* Phones */
+@media (max-width: 480px) {
+  #team {
+    padding: 60px 15px;
+  }
+
+  .team-card {
+    padding: 15px;
+  }
+
+  .team-card img {
+    height: 200px;
+  }
+}

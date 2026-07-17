@@ -261,6 +261,7 @@ body {
 /* ================= ABOUT SECTION ================= */
 .about {
   padding: 80px 6%;
+  height: 100vh;
   background: #ffffff;
   overflow: hidden;
   background: #f8fafc; /* soft white (better than pure white) */
