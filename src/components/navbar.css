@@ -1,0 +1,25 @@
+.navbar{
+    width: 100%;
+    top: 0;
+    display: flex;
+    color: white;
+    justify-content: space-between;
+    padding:20px 5%;
+    z-index: 10;
+    position:absolute;
+    top:0;
+}
+
+.navbar ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+.navbar li {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.navbar li:hover {
+  color: #5b0f1a;
+}
